@@ -1,0 +1,5 @@
+{
+  "name": "SeniorConnect",
+  "description": "A simplified, senior-friendly home dashboard and family connection app with large tap targets and visual communication tools.",
+  "requestFramePermissions": ["microphone"]
+}
